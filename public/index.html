@@ -3,9 +3,14 @@
 <html lang="th">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
     <title>Library Management System</title>
-    <link rel="stylesheet" href="css/style.css">
+
+    <link rel="stylesheet"
+          href="/css/style.css">
 </head>
 <body>
 
@@ -122,21 +127,35 @@
                     <h2>--</h2>
                 </div>
 
-                <div class="stat-card">
-                    <span>Total Members</span>
-                    <h2>--</h2>
-                </div>
+               
+<section class="stat-grid">
 
-                <div class="stat-card">
-                    <span>Borrowed Books</span>
-                    <h2>--</h2>
-                </div>
+    <div class="stat-card">
+        <span>Total Books</span>
+        <h2 id="totalBooks">0</h2>
+        <small>All books in library</small>
+    </div>
 
-                <div class="stat-card">
-                    <span>Overdue Books</span>
-                    <h2>--</h2>
-                </div>
-            </section>
+    <div class="stat-card">
+        <span>Total Members</span>
+        <h2 id="totalMembers">0</h2>
+        <small>Registered members</small>
+    </div>
+
+    <div class="stat-card">
+        <span>Borrowed Books</span>
+        <h2 id="borrowedBooks">0</h2>
+        <small>Currently borrowed</small>
+    </div>
+
+    <div class="stat-card">
+        <span>Overdue Books</span>
+        <h2 id="overdueBooks">0</h2>
+        <small>Past due date</small>
+    </div>
+
+</section>
+
 
             <script src="js/app.js"></script>
                 <h3>System Status</h3>
@@ -146,6 +165,6 @@
         </main>
     </div>
 
-    <script src="js/app.js"></script>
+  <section class="stat-grid">
 </body>
 </html>
