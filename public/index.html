@@ -1,0 +1,151 @@
+
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Library Management System</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <div class="login-page" id="loginPage">
+
+        <div class="login-brand">
+            <div class="brand-icon">📚</div>
+            <h1>LIBRARY</h1>
+            <p>MANAGEMENT SYSTEM</p>
+        </div>
+
+        <div class="login-card">
+
+            <div class="book-icon">📖</div>
+
+            <h2>Welcome Back</h2>
+            <p class="subtitle">
+                Sign in to manage your library
+            </p>
+
+            <form id="loginForm">
+
+                <label for="username">Username</label>
+                <input
+                    type="text"
+                    id="username"
+                    placeholder="Enter your username"
+                    autocomplete="username"
+                    required
+                >
+
+                <label for="password">Password</label>
+
+                <div class="password-box">
+                    <input
+                        type="password"
+                        id="password"
+                        placeholder="Enter your password"
+                        autocomplete="current-password"
+                        required
+                    >
+
+                    <button
+                        type="button"
+                        id="togglePassword"
+                        class="toggle-password"
+                    >Show</button>
+                </div>
+
+                <div id="loginMessage" class="message"></div>
+
+                <button type="submit" id="loginButton" class="login-button">
+                    Sign In
+                </button>
+
+            </form>
+
+            <p class="login-footer">
+                Library Management System © 2026
+            </p>
+
+        </div>
+    </div>
+
+
+    <!-- Dashboard -->
+    <div id="dashboardPage" class="dashboard hidden">
+
+        <aside class="sidebar">
+            <div class="sidebar-brand">
+                📚 LIBRARY
+                <small>MANAGEMENT SYSTEM</small>
+            </div>
+
+            <nav>
+                <button class="nav-item active">Dashboard</button>
+                <button class="nav-item">Books</button>
+                <button class="nav-item">Members</button>
+                <button class="nav-item">Borrow & Return</button>
+                <button class="nav-item">Fines</button>
+                <button class="nav-item">Reports</button>
+            </nav>
+
+            <button id="logoutButton" class="logout-button">
+                Logout
+            </button>
+        </aside>
+
+        <main class="dashboard-main">
+
+            <header class="topbar">
+                <div>
+                    <h2>Dashboard</h2>
+                    <p>Library overview and management</p>
+                </div>
+
+                <div class="user-info">
+                    <div class="avatar">A</div>
+                    <div>
+                        <strong id="userName">Administrator</strong>
+                        <small id="userRole">Admin</small>
+                    </div>
+                </div>
+            </header>
+
+            <section class="welcome-card">
+                <h2>Welcome to Library Management System</h2>
+                <p>Manage your library efficiently in one place.</p>
+            </section>
+
+            <section class="stat-grid">
+                <div class="stat-card">
+                    <span>Total Books</span>
+                    <h2>--</h2>
+                </div>
+
+                <div class="stat-card">
+                    <span>Total Members</span>
+                    <h2>--</h2>
+                </div>
+
+                <div class="stat-card">
+                    <span>Borrowed Books</span>
+                    <h2>--</h2>
+                </div>
+
+                <div class="stat-card">
+                    <span>Overdue Books</span>
+                    <h2>--</h2>
+                </div>
+            </section>
+
+            <script src="js/app.js"></script>
+                <h3>System Status</h3>
+                <p id="systemStatus">Checking system...</p>
+            </section>
+
+        </main>
+    </div>
+
+    <script src="js/app.js"></script>
+</body>
+</html>
